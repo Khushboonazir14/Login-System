@@ -1,0 +1,86 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: #f2f2f2;
+    font-family: Arial, sans-serif;
+}
+
+/* Is container ko center karne ke liye */
+.container {
+    background: white;
+    padding: 30px;
+    width: 350px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    
+    /* Center horizontal aur thoda niche vertical */
+    margin: 100px auto; 
+    
+    /* Text center (heading ke liye) */
+    text-align: center; 
+}
+
+/* Labels ko left-align karne ke liye */
+label {
+    display: block;
+    text-align: left; /* Labels ab left mein rahenge */
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 5px;
+    margin-top: 10px;
+}
+
+/* Inputs styling */
+input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box; /* Width fix karne ke liye */
+}
+
+/* Button styling */
+button {
+    width: 100%;
+    padding: 10px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 20px;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+.error {
+    color: #721c24;
+    background: #f8d7da;
+    padding: 12px;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    display: block;
+    border: 1px solid #f5c6cb;
+}
+form a {
+    display: inline-block;
+    margin-top: 15px;
+    text-decoration: none;
+    color: #0f4200;
+    font-size: 15px;
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+
+form a:hover {
+    color: #52c923;
+    text-decoration: underline;
+}
+h1{
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    color: green;
+}
